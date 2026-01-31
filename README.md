@@ -1,2 +1,2 @@
 # test
-ignore
+ignore (test)
